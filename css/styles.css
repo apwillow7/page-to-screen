@@ -308,7 +308,47 @@ a {
     font-family: 'BebasNeue', sans-serif;
     color: #6C1C6D;
     text-align: center;
-    margin-bottom: 20px;
+    margin: 0 0 20px;
+}
+
+.home_intro {
+    max-width: 1680px;
+    margin: 0 auto 40px;
+}
+
+.intro_cards {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 24px;
+    align-items: start;
+    max-width: 960px;
+    margin: 0 auto;
+}
+
+.intro_card {
+    min-width: 0;
+    padding: 28px clamp(20px, 3vw, 36px);
+    background: #ffffff;
+    border: 1px solid #e2d5e8;
+    border-radius: 8px;
+    box-sizing: border-box;
+}
+
+.intro_card .section_title {
+    margin: 0 0 12px;
+    text-align: left;
+}
+
+.mission_section .section_title {
+    text-align: center;
+}
+
+.intro_card .welcome_message,
+.intro_card .body_text {
+    margin: 0;
+    color: #4a4a4a;
+    line-height: 1.7;
+    text-align: left;
 }
 
 .welcome_message, .body_text, .navigate_list li, .data_list li {
@@ -322,12 +362,18 @@ a {
 
 .header_buttons {
     display: flex;
+    flex-wrap: wrap;
     justify-content: center;
-    gap: 20px;
-    margin-bottom: 40px;
-    margin-top: 40px;
+    gap: 16px;
+    margin: 24px auto 0;
+    padding: 0;
+    max-width: 960px;
 
     list-style: none;
+}
+
+.home_page .header_buttons .btn {
+    box-sizing: border-box;
 }
 
 .button_container {
@@ -337,6 +383,10 @@ a {
 }
 
 .btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 48px;
   padding: 16px 24px;
   font-weight: 500;
   border-radius: 10px;
@@ -1554,6 +1604,15 @@ form > .contact_form_group {
         font-size: clamp(28px, 7vw, 38px);
     }
 
+    .home_page .intro_cards {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 16px;
+    }
+
+    .home_page .intro_card {
+        padding: 20px;
+    }
+
     .home_page .page_wrapper,
     .home_page .feature_section,
     .home_page .trailer_section {
@@ -1570,19 +1629,12 @@ form > .contact_form_group {
         flex-direction: column;
         align-items: stretch;
         gap: 12px;
-        margin: 28px 12px 36px;
-        padding: 0;
-    }
-
-    .home_page .header_buttons li {
-        list-style: none;
+        margin: 20px 0 32px;
     }
 
     .home_page .header_buttons .btn {
-        display: flex;
         width: 100%;
         box-sizing: border-box;
-        justify-content: center;
         padding: 14px 16px;
         text-align: center;
         overflow-wrap: anywhere;
