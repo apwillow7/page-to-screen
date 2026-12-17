@@ -1216,6 +1216,7 @@ p.anticipated_description {
     border-radius: 6px;
     border-left: 4px solid #6C1C6D;
     font-size: 15px;
+    font-style: normal;
     transition: transform 0.2s ease;
     align-items: center;
     justify-items: center;
